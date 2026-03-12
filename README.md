@@ -89,7 +89,7 @@ This repository is intended to provide:
 
 ## Website
 
-[fastpubsub.com](https://fastpubsub.com)
+[www.fastpubsub.com](https://www.fastpubsub.com)
 
 ## Feedback
 
